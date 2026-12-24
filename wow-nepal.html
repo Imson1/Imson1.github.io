@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WOW Nepal – Imson Sherma</title>
+<meta name="description" content="Event identity, illustrated venue map and materials for WOW Nepal, designed by Imson Sherma.">
+<meta name="theme-color" content="#e8e8e8">
+<link rel="icon" href="images/avatar.webp" type="image/webp">
+<link rel="preload" href="fonts/UncutSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.add('motion', sessionStorage.getItem('loaded') ? 'seen' : 'loading')</script>
+<script src="js/lenis.min.js" defer blocking="render"></script>
+<script src="js/loader.js" defer blocking="render" onerror="document.documentElement.classList.remove('loading')"></script>
+<script src="js/motion.js" defer blocking="render" onerror="document.documentElement.classList.remove('motion')"></script>
+</head>
+<body>
+<div class="shade" aria-hidden="true"><img src="images/shadow.webp" width="1152" height="2048" alt=""></div>
+<header class="nav">
+  <nav aria-label="Main">
+    <a class="nav-profile" href="index.html" aria-label="Imson Sherma, home"><img src="images/avatar.webp" width="237" height="237" alt=""><span>Imson Sherma</span></a>
+    <a class="nav-link" href="index.html#works" aria-current="true">Work</a>
+    <a class="btn" href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+  <article class="project">
+    <div class="wrap">
+      <h1>WOW Nepal</h1>
+      <ul class="tags"><li><span>Graphic</span></li><li><span>Illustration</span></li></ul>
+      <p class="copy soft">Women of the World (WOW) Nepal took place on December 11–12, bringing people together for conversation, creativity, and connection. Managed by Vision Three Sixty, the event brought me on board as a freelance designer and illustrator. Working within the existing global WOW brand guidelines, my role was to adapt and align the visual identity across all WOW Nepal event materials.</p>
+    </div>
+    <div class="gallery">
+      <img src="images/wow-poster-1852.webp" srcset="images/wow-poster-960.webp 960w, images/wow-poster-1852.webp 1852w" sizes="(max-width: 700px) 100vw, 50vw" width="1852" height="1679" loading="eager" decoding="sync" fetchpriority="high" alt="Hand holding a blue and yellow WOW Nepal festival flyer against an orange background">
+      <img src="images/wow-tote-1852.webp" srcset="images/wow-tote-960.webp 960w, images/wow-tote-1852.webp 1852w" sizes="(max-width: 700px) 100vw, 50vw" width="1852" height="1679" loading="eager" decoding="sync" fetchpriority="high" alt="Canvas tote bag printed with the red WOW Nepal starburst logo">
+    </div>
+    <div class="wrap"><p class="copy soft">I transformed the venue (Rastriya Sabha Griha) into a playful, easy-to-navigate illustrated map that helps visitors get familiar with the venue and find their way around. Working closely with the event team, I mapped out the layout, planned how each area should appear, and brought the entire space to life through clear, engaging illustrations.</p></div>
+    <div class="gallery">
+      <img class="wide" src="images/wow-map-1920.webp" srcset="images/wow-map-960.webp 960w, images/wow-map-1920.webp 1920w, images/wow-map-3746.webp 3746w" sizes="100vw" width="3746" height="1678" loading="lazy" decoding="async" alt="Event Map: illustrated map of the Rastriya Sabha Griha venue">
+      <img src="images/wow-stage-1852.webp" srcset="images/wow-stage-960.webp 960w, images/wow-stage-1852.webp 1852w" sizes="(max-width: 700px) 100vw, 50vw" width="1852" height="1679" loading="lazy" decoding="async" alt="WOW Performances stage screen announcing Jhuma Limbu &amp; Raithane">
+      <video class="tile" src="videos/wow-intro.mp4" width="1852" height="1679" muted loop playsinline preload="none" aria-label="Animated WOW Nepal intro: colourful shapes that turn into the WOW Nepal logo"></video>
+    </div>
+  </article>
+</main>
+<a class="next" href="adventist-inbox.html">
+  <span class="next-text">
+    <span class="next-label soft">Next project</span>
+    <span class="next-title"><b>Adventist Inbox</b> <span class="soft">2026</span></span>
+  </span>
+  <span class="next-peek"><img src="images/inbox-brand-1920.webp" srcset="images/inbox-brand-960.webp 960w, images/inbox-brand-1920.webp 1920w, images/inbox-brand-3746.webp 3746w" sizes="100vw" width="3746" height="1678" loading="lazy" decoding="async" alt=""></span>
+</a>
+<script>
+// Load and play the video only while it is on screen
+(() => {
+  const video = document.querySelector('video.tile');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    video.controls = true;
+    video.preload = 'metadata';
+    video.addEventListener('loadedmetadata', () => { video.currentTime = video.duration - 0.2; }, { once: true });
+    return;
+  }
+  new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting) video.play().catch(() => { video.controls = true; });
+    else video.pause();
+  }, { rootMargin: '25% 0px' }).observe(video);
+})();
+</script>
+</body>
+</html>

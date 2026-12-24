@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playground – Imson Sherma</title>
+<meta name="description" content="Playground: experiments and other design work by Imson Sherma.">
+<meta name="theme-color" content="#e8e8e8">
+<link rel="icon" href="images/avatar.webp" type="image/webp">
+<link rel="preload" href="fonts/UncutSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.add('motion', sessionStorage.getItem('loaded') ? 'seen' : 'loading')</script>
+<script src="js/lenis.min.js" defer blocking="render"></script>
+<script src="js/loader.js" defer blocking="render" onerror="document.documentElement.classList.remove('loading')"></script>
+<script src="js/motion.js" defer blocking="render" onerror="document.documentElement.classList.remove('motion')"></script>
+</head>
+<body>
+<div class="shade" aria-hidden="true"><img src="images/shadow.webp" width="1152" height="2048" alt=""></div>
+<header class="nav">
+  <nav aria-label="Main">
+    <a class="nav-profile" href="index.html" aria-label="Imson Sherma, home"><img src="images/avatar.webp" width="237" height="237" alt=""><span>Imson Sherma</span></a>
+    <a class="nav-link" href="index.html#works" aria-current="true">Work</a>
+    <a class="btn" href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+  <article class="project">
+    <div class="wrap">
+      <h1>Playground</h1>
+      <p class="copy soft">A home for my random works and experiments. Things I make for fun, to explore new ideas, styles and tools outside of my main projects.</p>
+    </div>
+    <!-- Works come from playground-list.js -->
+    <div class="works"></div>
+  </article>
+</main>
+<a class="next" href="wow-nepal.html">
+  <span class="next-text">
+    <span class="next-label soft">Explore project</span>
+    <span class="next-title"><b>WOW Nepal</b> <span class="soft">2026</span></span>
+  </span>
+  <span class="next-peek pair"><img src="images/wow-poster-1852.webp" srcset="images/wow-poster-960.webp 960w, images/wow-poster-1852.webp 1852w" sizes="(max-width: 700px) 100vw, 50vw" width="1852" height="1679" loading="lazy" decoding="async" alt=""><img src="images/wow-tote-1852.webp" srcset="images/wow-tote-960.webp 960w, images/wow-tote-1852.webp 1852w" sizes="(max-width: 700px) 100vw, 50vw" width="1852" height="1679" loading="lazy" decoding="async" alt=""></span>
+</a>
+<script src="playground-list.js"></script>
+<script src="js/playground.js"></script>
+</body>
+</html>

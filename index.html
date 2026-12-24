@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imson Sherma – Multidisciplinary Designer</title>
+<meta name="description" content="Imson Sherma is a multidisciplinary designer based in Kathmandu, Nepal, solving business problems through thoughtful design.">
+<meta name="theme-color" content="#e8e8e8">
+<link rel="icon" href="images/avatar.webp" type="image/webp">
+<link rel="preload" href="fonts/UncutSans-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.add('motion', sessionStorage.getItem('loaded') ? 'seen' : 'loading')</script>
+<script src="js/lenis.min.js" defer blocking="render"></script>
+<script src="js/loader.js" defer blocking="render" onerror="document.documentElement.classList.remove('loading')"></script>
+<script src="js/motion.js" defer blocking="render" onerror="document.documentElement.classList.remove('motion')"></script>
+</head>
+<body>
+<div class="shade" aria-hidden="true"><img src="images/shadow.webp" width="1152" height="2048" alt=""></div>
+<header class="nav">
+  <nav aria-label="Main">
+    <a class="nav-profile" href="#top" aria-label="Imson Sherma, home" aria-current="page"><img src="images/avatar.webp" width="237" height="237" alt=""><span>Imson Sherma</span></a>
+    <a class="nav-link" href="#works">Work</a>
+    <a class="btn" href="contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="hero wrap">
+    <img class="avatar" src="images/avatar.webp" width="237" height="237" alt="Portrait of Imson Sherma">
+    <h1 class="soft"><span class="keep">Hello<span class="emoji wave">👋</span>,</span> I’m Imson Sherma</h1>
+    <p class="lead">I solve business problems through thoughtful design.</p>
+    <p class="bio soft">Multidisciplinary Designer based in Kathmandu, Nepal. Graduated from Islington College with a <strong>BSc (Hons) Multimedia.</strong></p>
+    <div class="actions"><a class="btn" href="contact.html">Contact</a><a class="btn btn-go" href="#works">My Works</a></div>
+  </section>
+
+  <section class="index wrap" id="works">
+    <h2 class="soft">Feature Projects</h2>
+    <ol>
+      <li><a href="wow-nepal.html"><b>WOW Nepal</b> <span class="soft">2026</span></a></li>
+      <li><a href="adventist-inbox.html"><b>Adventist Inbox</b> <span class="soft">2026</span></a></li>
+      <li><a href="global-bible-school.html"><b>Global Bible School</b> <span class="soft">2025</span></a></li>
+      <li><a href="space-chimp.html"><b>Space Chimp</b> <span class="soft">2024</span></a></li>
+    </ol>
+    <div class="more"><p class="soft">Random works &amp; experiments</p><a href="playground.html"><span class="name">Playground</span> <svg class="ball" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><defs><radialGradient id="ball-light" cx=".36" cy=".28" r=".8"><stop offset="0" stop-color="#ffa253"/><stop offset=".5" stop-color="#f4732a"/><stop offset="1" stop-color="#c8431a"/></radialGradient></defs><circle cx="24" cy="24" r="22.5" fill="url(#ball-light)"/><g class="seams" fill="none" stroke="#3a1c12" stroke-width="2.2"><path transform="rotate(-24 24 24)" d="M24 1.5v45M1.5 24h45M8.6 7.6c8.4 8.8 8.4 24 0 32.8M39.4 7.6c-8.4 8.8-8.4 24 0 32.8"/></g><circle cx="24" cy="24" r="21.9" fill="none" stroke="#3a1c12" stroke-opacity=".28" stroke-width="1.2"/></svg></a></div>
+  </section>
+</main>
+<script>
+// Highlight "Work" in the navbar while the projects are on screen
+(() => {
+  const profile = document.querySelector('.nav-profile'), work = document.querySelector('.nav-link');
+  const list = document.querySelector('#works ol');
+  const update = () => {
+    const atEnd = scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+    const onWork = scrollY > 0 && (atEnd || list.getBoundingClientRect().top < innerHeight / 2);
+    (onWork ? profile : work).removeAttribute('aria-current');
+    (onWork ? work : profile).setAttribute('aria-current', 'true');
+  };
+  addEventListener('scroll', update, { passive: true });
+  addEventListener('resize', update);
+  update();
+})();
+</script>
+</body>
+</html>
